@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use RegimeAtlas, cite the versioned software and the associated preprint."
+title: "RegimeAtlas"
+type: software
+version: "1.0.0"
+date-released: "2026-04-08"
+authors:
+  - family-names: Gupta
+    given-names: Aryan
+    orcid: "https://orcid.org/0009-0001-8179-5145"
+doi: "10.5281/zenodo.19465797"
+repository-code: "https://github.com/guptaaryanr/RegimeAtlas"
+url: "https://github.com/guptaaryanr/RegimeAtlas/releases/tag/v1.0.0"
+preferred-citation:
+  type: article
+  title: "Trajectory-Only Structural Regime Detection in Deterministic Dynamical Systems"
+  authors:
+    - family-names: Gupta
+      given-names: Aryan
+      orcid: "https://orcid.org/0009-0001-8179-5145"
+  year: 2026
+  doi: "10.5281/zenodo.20278240"
