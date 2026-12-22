@@ -1,8 +1,14 @@
-# Structural Regimes Toolkit
+# RegimeAtlas
 
 A minimal, non-ML Python toolkit for detecting **structural regime changes in deterministic dynamical systems from trajectories**.
 
-This repository is the paper-freeze implementation for the structural-regimes study. The codebase emphasizes:
+This repository is the paper-freeze implementation for the structural-regimes study.
+
+- [Preprint DOI](https://doi.org/10.5281/zenodo.20278240)
+- [Software DOI](https://doi.org/10.5281/zenodo.19465797)
+- [Versioned software release](https://github.com/guptaaryanr/RegimeAtlas/releases/tag/v1.0.0)
+
+The codebase emphasizes:
 
 - canonical physical ODE benchmarks
 - trajectory-only structural indicators
@@ -113,4 +119,4 @@ See [docs/PAPER_REPRODUCTION.md](docs/PAPER_REPRODUCTION.md) for the exact freez
 
 - `configs/` contains the supported study configs for the paper and benchmark suite
 - generated outputs are ignored by default via `.gitignore`
-- this repository does **not** assign a public license yet; choose one before public release
+- the code is source-available for academic review, non-commercial research, educational use and reproduction of the published results under the terms of [LICENSE](LICENSE); commercial use and redistribution are not permitted without separate permission
